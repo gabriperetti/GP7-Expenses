@@ -1,0 +1,34 @@
+// All the text of the English version.
+const n = (k, one, many) => `${k} ${k === 1 ? one : many}`;
+export const L = {
+  locale: undefined, alwaysComma: false, db: 'expenses-tracker-en', prefix: 'expenses-en.', fileName: 'GP7 Expenses',
+  tabs: { overview: 'Overview', expense: 'Expenses', income: 'Income' },
+  cats: { groceries: 'Groceries', 'eating-out': 'Eating out', home: 'Home & bills', transport: 'Transport', health: 'Health', shopping: 'Shopping', fun: 'Fun', subscriptions: 'Subscriptions', work: 'Work', other: 'Other', salary: 'Salary', freelance: 'Side jobs', refunds: 'Refunds', gifts: 'Gifts', 'income-other': 'Other' },
+  today: 'Today', yesterday: 'Yesterday', prevMonth: 'Previous month', nextMonth: 'Next month', goNow: 'Go to this month', search: 'Search', settings: 'Settings',
+  done: 'Done', cancel: 'Cancel', undo: 'Undo', back: 'Back', save: 'Save', add: 'Add', later: 'Later',
+  // Overview
+  income: 'Income', spent: 'Expenses', spentShare: p => `${p} of income spent`, left: m => `${m} left`, over: m => `${m} over your income`,
+  barLabel: 'Share of income spent',
+  growth: 'On total savings', savedNow: 'Saved this month', savedThen: 'Saved that month',
+  wealthBefore: 'Total before', wealthAfter: 'Total after', setWealth: 'Set your total savings',
+  byCategory: 'Expenses by category', nothingSpent: m => `No expenses in ${m}.`,
+  // Total savings
+  wealth: 'Total savings', wealthTitle: 'Starting total', wealthMonth: 'At the start of', wealthRemove: 'Remove total savings', notSet: 'Not set', wealthSaved: 'Total savings saved',
+  // Entries
+  kinds: {
+    expense: { count: k => n(k, 'expense', 'expenses'), empty: m => `No expenses in ${m}.`, none: 'No expenses match.', new: 'New expense', edit: 'Edit expense', remove: 'Delete expense', removed: 'Expense deleted', addLabel: 'Add expense', cats: 'Expense categories', type: 'Expense' },
+    income: { count: k => n(k, 'entry', 'entries'), empty: m => `No income in ${m}.`, none: 'No income matches.', new: 'New income', edit: 'Edit income', remove: 'Delete income', removed: 'Income deleted', addLabel: 'Add income', cats: 'Income categories', type: 'Income' },
+  },
+  amount: 'Amount', category: 'Category', note: 'Note', optional: 'Optional', date: 'Date', badAmount: a => `Enter an amount above zero, like ${a}.`, badDate: 'Choose a date.',
+  saved: 'Saved', added: m => `Added ${m}`, saveFailed: "Couldn't save. Nothing was changed; please try again.", undoFailed: "Couldn't undo that.",
+  // Categories
+  addCat: 'Add a category', newCat: 'New category', editCat: 'Edit category', name: 'Name', icon: 'Icon', catName: 'Category name', noName: 'Give it a name.', nameTaken: 'You already have a category with that name.', removeCat: 'Remove category', moveAndRemove: (what, to) => `Move ${what} to ${to} and remove`,
+  // Data
+  data: 'Your data', backup: 'Back up…', restore: 'Restore a backup…', currency: 'Currency',
+  dataNote: (k, last) => `${n(k, 'entry', 'entries')} · ${last ? `Last backup: ${last}` : 'No backup yet'}`,
+  backupNow: 'Back up', backupTitle: 'Back up your data', lastBackup: d => `Last backup: ${d}`, backupDone: 'Backup created', backupFailed: "Couldn't create the backup.",
+  restored: (a, u, s) => `Restored: ${a} added, ${u} updated` + (s ? `, ${s} unreadable` : ''), restoreFailed: "Couldn't restore. Nothing was changed.", notBackup: "That file isn't a GP7 - Expenses backup.", newerBackup: 'That backup comes from a newer version of the app. Update the app first.',
+  // Backup sheet
+  backupSheet: 'Backup', create: 'Create', importBtn: 'Import a backup', period: 'Period', from: 'From', to: 'To', last3: 'Last 3 months', thisYear: 'This year', all: 'Everything', found: (k, inc, out) => `${n(k, 'entry', 'entries')} · Income ${inc} · Expenses ${out}`, badPeriod: 'The end date is before the start date.', emptyPeriod: 'Nothing in this period.',
+  openFailed: "Your data couldn't be opened. Close the app fully and open it again. Private browsing can also cause this.",
+};
