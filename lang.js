@@ -1,5 +1,7 @@
 // All the text of the English version.
 const n = (k, one, many) => `${k} ${k === 1 ? one : many}`;
+const nth = d => d + (d > 10 && d < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][d % 10] || 'th');
+const months = k => k === 1 ? 'one month' : `${['two', 'three', 'four', 'five', 'six'][k - 2]} months`;
 export const L = {
   locale: undefined, alwaysComma: false, db: 'expenses-tracker-en', prefix: 'expenses-en.', fileName: 'GP7 Expenses',
   tabs: { overview: 'Overview', expense: 'Expenses', income: 'Income' },
@@ -12,6 +14,11 @@ export const L = {
   growth: 'On total savings', savedNow: 'Saved this month', savedThen: 'Saved that month',
   wealthBefore: 'Total before', wealthAfter: 'Total after', setWealth: 'Set your total savings',
   byCategory: 'Expenses by category', nothingSpent: m => `No expenses in ${m}.`,
+  usual: 'Compared to usual', asUsual: 'As usual', usualLine: (a, b, d) => `${a} spent${d ? ` by the ${nth(d)}` : ''}, usually ${b}`, usually: (m, d) => `Usually ${m}${d ? ` by the ${nth(d)}` : ''}`,
+  othersSame: k => `${n(k, 'other category', 'other categories')} as usual`, others: k => n(k, 'other category', 'other categories'), averageOf: m => `Average of ${m}`,
+  // Trends
+  trends: 'Trends', noTrends: 'Nothing to show yet.', pace: 'Month pace', paceLine: (by, m) => `${by ? `by ${by} · ` : ''}usual ${m}`, soFar: 'so far', wholeMonth: 'in the month', thisMonth: 'This month', forecast: 'Forecast', typical: 'Usual',
+  savedOver: 'Savings over time', onAverage: 'a month on average', savedIn: (m, k) => `${m} saved in ${months(k)}`, lostIn: (m, k) => `${m} spent over your income in ${months(k)}`, inProgress: 'Month still in progress',
   // Total savings
   wealth: 'Total savings', wealthTitle: 'Starting total', wealthMonth: 'At the start of', wealthRemove: 'Remove total savings', notSet: 'Not set', wealthSaved: 'Total savings saved',
   // Entries
