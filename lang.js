@@ -23,6 +23,11 @@ export const L = {
   saved: 'Saved', added: m => `Added ${m}`, saveFailed: "Couldn't save. Nothing was changed; please try again.", undoFailed: "Couldn't undo that.",
   // Subscriptions
   subs: 'Subscriptions', perMonth: 'Every month', perYear: 'Every year', often: 'How often', monthly: 'Monthly', yearly: 'Yearly', renewal: 'Next renewal', addSub: 'Add a subscription', newSub: 'New subscription', editSub: 'Edit subscription', stopSub: 'Stop subscription', subStopped: 'Subscription stopped', payDay: d => `On day ${d}`, startsIn: m => `from ${m}`, dayOfMonth: 'Day of the month', startMonth: 'Starting from',
+  // Bank movements
+  interest: 'Revolut interest', ownTransfer: 'Between your accounts', otherCoin: k => `${k} in another currency`, odd: k => `${k} to check: they don't match the balance`,
+  bankTitle: 'Import movements', importN: k => k ? `Import ${k}` : 'Import', imported: k => `Imported: ${k}`, already: (name, m) => `Already there: ${name} · ${m}`, skippedBefore: 'Left out last time',
+  known: k => `${k} already imported`, pending: k => `${k} not booked yet`, unreadable: k => `${k} unreadable`, nothingNew: k => k ? `Nothing new: ${k} already imported` : 'No movements in this file.',
+  notBank: "This file isn't an Isybank list of movements or a Revolut statement.", bankFailed: "Couldn't import the file.",
   // Categories
   addCat: 'Add a category', newCat: 'New category', editCat: 'Edit category', name: 'Name', icon: 'Icon', catName: 'Category name', noName: 'Give it a name.', nameTaken: 'You already have a category with that name.', removeCat: 'Remove category', moveAndRemove: (what, to) => `Move ${what} to ${to} and remove`,
   // Data
