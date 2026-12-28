@@ -22,7 +22,7 @@ export const L = {
   amount: 'Amount', category: 'Category', note: 'Note', optional: 'Optional', date: 'Date', badAmount: a => `Enter an amount above zero, like ${a}.`, badDate: 'Choose a date.',
   saved: 'Saved', added: m => `Added ${m}`, saveFailed: "Couldn't save. Nothing was changed; please try again.", undoFailed: "Couldn't undo that.",
   // Subscriptions
-  subs: 'Subscriptions', perMonth: 'Every month', addSub: 'Add a subscription', newSub: 'New subscription', editSub: 'Edit subscription', stopSub: 'Stop subscription', subStopped: 'Subscription stopped', payDay: d => `On day ${d}`, startsIn: m => `from ${m}`, dayOfMonth: 'Day of the month', startMonth: 'Starting from',
+  subs: 'Subscriptions', perMonth: 'Every month', perYear: 'Every year', often: 'How often', monthly: 'Monthly', yearly: 'Yearly', renewal: 'Next renewal', addSub: 'Add a subscription', newSub: 'New subscription', editSub: 'Edit subscription', stopSub: 'Stop subscription', subStopped: 'Subscription stopped', payDay: d => `On day ${d}`, startsIn: m => `from ${m}`, dayOfMonth: 'Day of the month', startMonth: 'Starting from',
   // Categories
   addCat: 'Add a category', newCat: 'New category', editCat: 'Edit category', name: 'Name', icon: 'Icon', catName: 'Category name', noName: 'Give it a name.', nameTaken: 'You already have a category with that name.', removeCat: 'Remove category', moveAndRemove: (what, to) => `Move ${what} to ${to} and remove`,
   // Data
