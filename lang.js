@@ -19,6 +19,10 @@ export const L = {
   // Trends
   trends: 'Trends', noTrends: 'Nothing to show yet.', pace: 'Month pace', paceLine: (by, m) => `${by ? `by ${by} · ` : ''}usual ${m}`, soFar: 'so far', wholeMonth: 'in the month', thisMonth: 'This month', forecast: 'Forecast', typical: 'Usual',
   savedOver: 'Savings over time', onAverage: 'a month on average', savedIn: (m, k) => `${m} saved in ${months(k)}`, lostIn: (m, k) => `${m} spent over your income in ${months(k)}`, inProgress: 'Month still in progress',
+  // Money to get back
+  toGetBack: 'To get back', backFrom: 'From', received: 'Received', totalOwed: 'Total', nobody: 'No name', ofTotal: m => `of ${m}`, gotSome: m => `${m} received`, amountGot: 'Amount received', whichIncome: 'Which income is it?', addRefund: 'Add it to Refunds', gotBack: m => `Received: ${m}`, badBack: m => `Enter an amount to get back, up to ${m}.`,
+  // Year in review
+  yourYear: y => `Your ${y}`, yearTitle: 'Your year', soFarYear: y => `${y} so far`, prevYear: 'Previous year', nextYear: 'Next year', monthsOf: k => `${k} of 12 months`, savedYear: 'Saved', earned: 'Earned', spentYear: 'Spent', byMonth: 'Month by month', best: 'Best', worst: 'Hardest', topCats: 'Top categories', mostVisited: 'Most visited', times: k => n(k, 'time', 'times'), biggest: 'Biggest expense', perDay: 'Average per day',
   // Total savings
   wealth: 'Total savings', wealthTitle: 'Starting total', wealthMonth: 'At the start of', wealthRemove: 'Remove total savings', notSet: 'Not set', wealthSaved: 'Total savings saved',
   // Entries
