@@ -21,6 +21,11 @@ export const L = {
   savedOver: 'Savings over time', onAverage: 'a month on average', savedIn: (m, k) => `${m} saved in ${months(k)}`, lostIn: (m, k) => `${m} spent over your income in ${months(k)}`, inProgress: 'Month still in progress',
   // Money to get back
   toGetBack: 'To get back', backFrom: 'From', received: 'Received', totalOwed: 'Total', nobody: 'No name', ofTotal: m => `of ${m}`, gotSome: m => `${m} received`, amountGot: 'Amount received', whichIncome: 'Which income is it?', addRefund: 'Add it to Refunds', gotBack: m => `Received: ${m}`, badBack: m => `Enter an amount to get back, up to ${m}.`,
+  // Projects
+  projects: 'Projects', newOne: 'New', edit: 'Edit', trips: 'Trips', otherProjects: 'Other projects', trip: 'Trip', project: 'Project', kindOfProject: 'Type', noProjects: 'No projects yet.', tripName: 'Lisbon', projectName: 'NAS', planned: 'Planned amount', choose: 'Choose expenses', removeProject: 'Delete project', projectRemoved: 'Project deleted, expenses kept',
+  inDays: k => k === 1 ? 'tomorrow' : `in ${k} days`, underway: 'under way', since: m => `Since ${m}`, aDay: m => `${m} a day there`, ofPlan: m => `of ${m} planned`, leftPlan: m => `${m} left`, overPlan: m => `${m} over`,
+  byDay: 'Day by day', byWeek: 'Week by week', byYear: 'Year by year', before: 'Before', after: 'After', whereWent: 'Where it went', biggestFirst: 'Biggest first',
+  noLimit: 'Optional', selected: k => `${k} selected`, inThis: 'Already in this project', alreadyIn: name => `Already in ${name}`, showMore: 'Show more', nothingHere: 'Nothing found.',
   // Year in review
   yourYear: y => `Your ${y}`, yearTitle: 'Your year', soFarYear: y => `${y} so far`, prevYear: 'Previous year', nextYear: 'Next year', monthsOf: k => `${k} of 12 months`, savedYear: 'Saved', earned: 'Earned', spentYear: 'Spent', byMonth: 'Month by month', best: 'Best', worst: 'Hardest', topCats: 'Top categories', mostVisited: 'Most visited', times: k => n(k, 'time', 'times'), biggest: 'Biggest expense', perDay: 'Average per day',
   // Total savings
